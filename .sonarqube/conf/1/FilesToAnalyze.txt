@@ -1,0 +1,4 @@
+﻿C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Coneccion\ConeccionSQL.cs
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Coneccion\Properties\AssemblyInfo.cs
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Coneccion\UserData.cs
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Coneccion\packages.config

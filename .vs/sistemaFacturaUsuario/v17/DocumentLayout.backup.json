@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA94B2B-23A4-4E0C-8444-6B10A020696C}|sistemaFacturaUsuario\\sistemaFacturaUsuario.csproj|c:\\users\\manff\\documents\\clase\\ingenieria de software 1\\proyectocsharp\\sistemafacturausuario\\sistemafacturausuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA94B2B-23A4-4E0C-8444-6B10A020696C}|sistemaFacturaUsuario\\sistemaFacturaUsuario.csproj|solutionrelative:sistemafacturausuario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA94B2B-23A4-4E0C-8444-6B10A020696C}|sistemaFacturaUsuario\\sistemaFacturaUsuario.csproj|C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\sistemafacturausuario\\factura\\crearfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA94B2B-23A4-4E0C-8444-6B10A020696C}|sistemaFacturaUsuario\\sistemaFacturaUsuario.csproj|solutionrelative:sistemafacturausuario\\factura\\crearfactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "crearFactura.cs",
+              "DocumentMoniker": "C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\sistemaFacturaUsuario\\Factura\\crearFactura.cs",
+              "RelativeDocumentMoniker": "sistemaFacturaUsuario\\Factura\\crearFactura.cs",
+              "ToolTip": "C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\sistemaFacturaUsuario\\Factura\\crearFactura.cs",
+              "RelativeToolTip": "sistemaFacturaUsuario\\Factura\\crearFactura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T05:49:20.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\sistemaFacturaUsuario\\Program.cs",
+              "RelativeDocumentMoniker": "sistemaFacturaUsuario\\Program.cs",
+              "ToolTip": "C:\\Users\\manff\\Documents\\Clase\\Ingenieria de software 1\\proyectocsharp\\sistemaFacturaUsuario\\sistemaFacturaUsuario\\Program.cs",
+              "RelativeToolTip": "sistemaFacturaUsuario\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T02:14:55.662Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\bin\Debug\Common.dll
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\bin\Debug\Common.pdb
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\obj\Debug\Common.dll
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\obj\Debug\Common.pdb

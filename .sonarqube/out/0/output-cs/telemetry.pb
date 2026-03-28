@@ -1,0 +1,1 @@
+RqC:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Common\Common.csprojò	CSharp7_3

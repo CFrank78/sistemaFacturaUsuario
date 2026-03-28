@@ -1,0 +1,1 @@
+ÅRsC:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Dominio\Dominio.csprojÚ	CSharp7_3

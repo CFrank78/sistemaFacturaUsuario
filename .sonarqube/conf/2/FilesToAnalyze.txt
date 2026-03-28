@@ -1,0 +1,3 @@
+﻿C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Dominio\UsuarioModelo.cs
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Dominio\Properties\AssemblyInfo.cs
+C:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Dominio\packages.config

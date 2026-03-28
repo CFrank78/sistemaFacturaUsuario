@@ -1,0 +1,1 @@
+…RwC:\Users\manff\Documents\Clase\Ingenieria de software 1\proyectocsharp\sistemaFacturaUsuario\Coneccion\Coneccion.csprojò	CSharp7_3
